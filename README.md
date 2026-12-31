@@ -2,11 +2,9 @@
 
 ### Robotics & Physical AI Developer
 
-**Physical AI · Humanoid Robotics · VLA Models · ROS 2 · MPC · Sensor Fusion · Autonomous Navigation**
-
 I work on **robotics and autonomous systems**, with a current focus on **Physical AI for industrial humanoid robots**.
 
-My background combines **optimal control**, **state estimation**, **robot navigation**, **ROS 2 systems**, and **machine learning**, with completed work on UAV autonomy and current research/development on **Vision-Language-Action systems for humanoid robots**.
+My background combines **optimal control**, **state estimation**, **robot navigation**, **ROS 2 systems**, and **machine learning**, with completed work on UAV autonomy and current research/development on RL applied for post-training and **Vision-Language-Action systems for humanoid robots**.
 
 ---
 
